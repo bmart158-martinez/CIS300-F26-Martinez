@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap');
+
 * {
     box-sizing: border-box;
 }
@@ -282,19 +284,23 @@ footer a:hover {
 
 .header-actions {
     display: flex;
+    align-items: center;
     gap: 20px;
 }
 
-.header-actions a {
+.header-actions input {
+    width: 220px;
+    padding: 10px 15px;
+    border: 1px solid #526B50;
+    border-radius: 20px;
+    background-color: #F8F6F0;
+    font-size: 0.9em;
     color: #26332B;
-    text-decoration: none;
-    font-weight: bold;
 }
 
-.header-actions a:hover {
-    color: #C87958;
+.header-actions input:focus {
+    outline: 2px solid #C87958;
 }
-
 
 /* WORKOUTS PAGE INTRODUCTION */
 
@@ -334,13 +340,14 @@ footer a:hover {
 
 #workout-levels {
     background-color: #D7E2D0;
-    padding: 60px 30px;
+    padding: 25px 30px 60px;
     text-align: center;
 }
 
 #workout-levels h2 {
     color: #26332B;
-    font-size: 2em;
+    font-size: 3em;
+    margin-top: 0;
     margin-bottom: 15px;
 }
 
@@ -677,4 +684,855 @@ footer a:hover {
     color: #526B50;
     font-style: italic;
     margin-top: 10px;
+}
+
+/* CRUXCRAFT DESIGN REFRESH */
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+main h2,
+main h3 {
+    font-family: 'Barlow Condensed', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* HEADER LINKS */
+
+.header-actions a {
+    color: #26332B;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.header-actions a:hover {
+    color: #C87958;
+}
+
+/* TEXTURED HOME PAGE HERO */
+
+#hero {
+    background-color: #D7E2D0;
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 0% 100%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.08) 25px,
+            transparent 27px
+        ),
+        linear-gradient(
+            135deg,
+            #E5ECDF,
+            #C5D5BD
+        );
+
+    padding: 70px 40px;
+}
+
+/* HERO TYPOGRAPHY */
+
+#hero-text h2 {
+    font-size: clamp(4em, 7vw, 6.5em);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+#hero-text p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+/* HERO IMAGE */
+
+#hero-image img {
+    border-radius: 16px;
+    box-shadow: 12px 12px 0 #526B50;
+}
+
+/* HERO BUTTON */
+
+#hero-text a {
+    display: inline-block;
+    background-color: #C87958;
+    color: #FFFFFF;
+    padding: 15px 28px;
+    border-radius: 6px;
+    transition: background-color 0.3s,
+                transform 0.3s;
+}
+
+#hero-text a:hover {
+    background-color: #526B50;
+    transform: translateY(-3px);
+}
+
+/* SMALL HERO LABEL */
+
+#hero-text .hero-label {
+    color: #526B50;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+/* COMMUNITY SECTION DESIGN REFRESH */
+
+#community {
+    background-color: #D7E2D0;
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 100% 0%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.08) 25px,
+            transparent 27px
+        ),
+        linear-gradient(
+            135deg,
+            #E5ECDF,
+            #C5D5BD
+        );
+
+    padding: 70px 40px;
+}
+
+#community-image img {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#community-text h2 {
+    font-size: clamp(2.5em, 4vw, 3.5em);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+#community-text p {
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+#community-text a {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 6px;
+    transition: background-color 0.3s,
+                transform 0.3s;
+}
+
+#community-text a:hover {
+    background-color: #526B50;
+    transform: translateY(-3px);
+}
+
+/* WORKOUT PAGE DESIGN REFRESH */
+
+#workout-levels {
+    background-color: #D7E2D0;
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 0% 100%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.10) 25px,
+            transparent 27px
+        ),
+        linear-gradient(
+            135deg,
+            #E5ECDF,
+            #C5D5BD
+        );
+
+    padding: 30px 40px 60px;
+    text-align: center;
+}
+
+#workout-levels h2 {
+    font-size: 3em;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.workout-cards {
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.workout-card {
+    background-color: #E5ECDF;
+    border: none;
+    border-radius: 0;
+    padding: 25px;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(38, 51, 43, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* TRAINING LEVEL PHOTOGRAPHS */
+
+.level-image {
+    display: block;
+    width: calc(100% + 50px);
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    margin: -25px -25px 25px;
+}
+
+/* TRAINING LEVEL COLORS */
+
+.workout-card:nth-child(1) {
+    background-color: #E5ECDF;
+}
+
+.workout-card:nth-child(2) {
+    background-color: #D7E2D0;
+}
+
+.workout-card:nth-child(3) {
+    background-color: #526B50;
+    color: #FFFFFF;
+}
+
+.workout-card:nth-child(3) h3 {
+    color: #FFFFFF;
+}
+
+.workout-card:nth-child(3) .level-label {
+    color: #E5ECDF;
+}
+
+/* CARD TYPOGRAPHY */
+
+.workout-card h3 {
+    font-size: 2.5em;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.workout-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(38, 51, 43, 0.18);
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 768px) {
+    .workout-cards {
+        flex-direction: column;
+    }
+}
+
+/* WORKOUT QUESTIONNAIRE HEADING */
+
+#workout-builder {
+    padding-top: 30px;
+}
+
+#workout-builder h2 {
+    font-size: 3.5em;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* WORKOUT HERO HEADING */
+
+#workout-intro h2 {
+    font-size: clamp(3em, 6vw, 5.5em);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+/* TUTORIALS HERO HEADING */
+
+#tutorials-hero h2 {
+    font-size: clamp(3em, 6vw, 5.5em);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+/* CLIMBING FUNDAMENTALS HEADING */
+
+#climbing-techniques {
+    padding-top: 30px;
+}
+
+#climbing-techniques h2 {
+    font-size: 3em;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* MOVEMENT LIBRARY */
+
+#video-tutorials {
+    background-color: #F8F6F0;
+
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 100% 0%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.08) 25px,
+            transparent 27px
+        );
+
+    padding: 30px 40px 60px;
+}
+
+#video-tutorials h2 {
+    font-size: 3.5em;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.video-container {
+    background-color: #D7E2D0;
+    border-radius: 0;
+    max-width: 900px;
+    padding: 30px;
+    box-shadow: 10px 10px 0 #526B50;
+}
+
+.video-container h3 {
+    font-size: 2em;
+    font-weight: 800;
+    margin-top: 0;
+}
+
+.video-container video {
+    border-radius: 0;
+}
+
+/* ADDITIONAL VIDEO TUTORIALS */
+
+.library-heading {
+    font-size: 2.8em;
+    font-weight: 800;
+    color: #26332B;
+    margin: 70px 0 30px;
+}
+
+.tutorial-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tutorial-card {
+    background-color: #D7E2D0;
+    text-align: left;
+    overflow: hidden;
+    box-shadow: 6px 6px 0 #526B50;
+    transition: transform 0.3s ease;
+}
+
+.tutorial-card:hover {
+    transform: translateY(-5px);
+}
+
+.tutorial-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.tutorial-info {
+    padding: 25px;
+}
+
+.tutorial-info h3 {
+    font-size: 1.8em;
+    font-weight: 800;
+    color: #26332B;
+    margin: 0 0 10px;
+}
+
+.tutorial-info p {
+    line-height: 1.6;
+}
+
+.creator {
+    color: #526B50;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.watch-link {
+    display: inline-block;
+    background-color: #526B50;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.watch-link:hover {
+    background-color: #26332B;
+}
+
+@media (max-width: 700px) {
+    .tutorial-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* EXPLORE MORE TUTORIALS SECTION */
+
+#more-tutorials {
+    background-color: #E5ECDF;
+
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 100% 0%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.07) 25px,
+            transparent 27px
+        ),
+        linear-gradient(135deg, #EDF2E9, #DCE7D6);
+
+    padding: 40px 40px 60px;
+}
+
+.library-heading {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* COMMUNITY PAGE */
+
+#community-hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("images/community-hero.jpg");
+
+    background-size: cover;
+    background-position: center 15%;
+    color: white;
+    text-align: center;
+    padding: 130px 30px;
+}
+
+#community-hero h2 {
+    color: white;
+    font-size: clamp(3em, 6vw, 5.5em);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0 0 25px;
+}
+
+#community-hero p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+#community-intro {
+    background-color: #F8F6F0;
+    text-align: center;
+    padding: 40px 30px 50px;
+}
+
+#community-intro h2 {
+    font-size: 3.5em;
+    font-weight: 800;
+    margin: 0 0 20px;
+}
+
+#community-intro p {
+    max-width: 850px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #526B50;
+}
+
+/* NAVIGATION SPACING */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 15px 20px;
+}
+
+/* COMMUNITY VIDEO GALLERY */
+
+#community-videos {
+    background-color: #E5ECDF;
+
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 100% 0%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.07) 25px,
+            transparent 27px
+        ),
+        linear-gradient(135deg, #EDF2E9, #DCE7D6);
+
+    padding: 40px 30px 60px;
+    text-align: center;
+}
+
+#community-videos h2 {
+    font-size: 3.5em;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+.community-video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    max-width: 800px;
+    margin: 35px auto 0;
+}
+
+.community-video-card {
+    background-color: #F8F6F0;
+    box-shadow: 8px 8px 0 #526B50;
+}
+
+.community-video-card video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    background-color: #26332B;
+}
+
+.community-video-info {
+    padding: 20px;
+}
+
+.community-video-info h3 {
+    font-size: 2em;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.community-video-info p {
+    color: #526B50;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .community-video-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CLIMB TOGETHER */
+
+#climb-together {
+    background-color: #F8F6F0;
+    padding: 50px 40px 60px;
+    text-align: center;
+}
+
+#climb-together h2 {
+    font-size: 3.5em;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+.connection-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.connection-card {
+    background-color: #D7E2D0;
+    padding: 30px;
+    border-top: 5px solid #526B50;
+}
+
+.connection-card h3 {
+    font-size: 1.8em;
+    font-weight: 800;
+    margin-top: 0;
+}
+
+.connection-card p {
+    line-height: 1.8;
+    color: #26332B;
+}
+
+.community-button {
+    display: inline-block;
+    background-color: #526B50;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.community-button:hover {
+    background-color: #26332B;
+}
+
+@media (max-width: 700px) {
+    .connection-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PROGRESS TRACKING PAGE */
+
+#progress-hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("images/progress-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 130px 30px;
+}
+
+#progress-hero h2 {
+    color: white;
+    font-size: clamp(3em, 6vw, 5.5em);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0 0 25px;
+}
+
+#progress-hero p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+/* CLIMBING STATISTICS */
+
+#progress-stats {
+    background-color: #D7E2D0;
+
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 0% 100%,
+            transparent 0px,
+            transparent 24px,
+            rgba(82, 107, 80, 0.10) 25px,
+            transparent 27px
+        ),
+        linear-gradient(135deg, #E5ECDF, #C5D5BD);
+
+    padding: 40px 30px 60px;
+    text-align: center;
+}
+
+#progress-stats h2,
+#climbing-log h2 {
+    font-size: 3.5em;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+.sample-label {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85em;
+    font-weight: 600;
+    color: #526B50;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 30px auto 0;
+}
+
+.stat-card {
+    background-color: #F8F6F0;
+    padding: 35px 20px;
+    box-shadow: 7px 7px 0 #526B50;
+}
+
+.stat-card h3 {
+    font-size: 4.5em;
+    font-weight: 800;
+    color: #526B50;
+    margin: 0;
+}
+
+.stat-card p {
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+
+/* CLIMBING LOG TABLE */
+
+#climbing-log {
+    background-color: #F8F6F0;
+    padding: 40px 30px 60px;
+    text-align: center;
+}
+
+.table-container {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    overflow-x: auto;
+}
+
+.progress-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.progress-table caption {
+    padding: 15px;
+    font-weight: 600;
+    color: #526B50;
+}
+
+.progress-table th {
+    background-color: #526B50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.progress-table td {
+    padding: 20px;
+    border-bottom: 1px solid #D7E2D0;
+}
+
+.progress-table tbody tr:nth-child(even) {
+    background-color: #E5ECDF;
+}
+
+.progress-table tbody tr:hover {
+    background-color: #D7E2D0;
+}
+
+.sent {
+    color: #526B50;
+    font-weight: 700;
+}
+
+.projecting {
+    color: #C87958;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CLIMBING GOALS */
+
+#climbing-goals {
+    background-color: #526B50;
+    color: #F8F6F0;
+    padding: 50px 40px 60px;
+    text-align: center;
+}
+
+#climbing-goals h2 {
+    color: #F8F6F0;
+    font-size: 3.5em;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+#climbing-goals > p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.goal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.goal-card {
+    background-color: #F8F6F0;
+    color: #26332B;
+    padding: 30px;
+    text-align: left;
+    box-shadow: 7px 7px 0 #26332B;
+}
+
+.goal-number {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 3.5em;
+    font-weight: 800;
+    color: #C87958;
+}
+
+.goal-card h3 {
+    font-size: 1.8em;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.goal-card p {
+    line-height: 1.8;
+}
+
+#climbing-goals .community-button {
+    background-color: #F8F6F0;
+    color: #526B50;
+}
+
+#climbing-goals .community-button:hover {
+    background-color: #D7E2D0;
+}
+
+@media (max-width: 700px) {
+    .goal-grid {
+        grid-template-columns: 1fr;
+    }
 }
